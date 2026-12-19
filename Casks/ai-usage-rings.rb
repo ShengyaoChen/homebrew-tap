@@ -1,6 +1,6 @@
 cask "ai-usage-rings" do
-  version "1.2"
-  sha256 "844f9168a5b087b704a36cc22cf9aec2a5778faa6c50aa48ad5324701bb570b1"
+  version "1.3"
+  sha256 "de81db295e31b753d75386d8c7e813a481647eef1d696cecbcfaabd7ac57ff31"
 
   url "https://github.com/ShengyaoChen/ai-usage-rings/releases/download/v#{version}/AI-Usage-Rings-#{version}.dmg"
   name "AI Usage Rings"
